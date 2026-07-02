@@ -1,0 +1,33 @@
+import math
+
+# Game settings
+WIDTH = 1200
+HEIGHT = 800
+FPS = 60
+
+TILE = 100
+MOUSE_SENSITIVITY = 0.0003
+
+# Raycasting settings
+FOV = math.pi / 3
+HALF_FOV = FOV / 2
+NUM_RAYS = 300
+MAX_DEPTH = 800
+DELTA_ANGLE = FOV / NUM_RAYS
+DIST = NUM_RAYS / (2 * math.tan(HALF_FOV))
+PROJ_COEFF = 3 * DIST * TILE
+SCALE = WIDTH // NUM_RAYS
+
+# Player settings
+PLAYER_POS = (150, 150)
+PLAYER_ANGLE = 0
+PLAYER_SPEED = 2
+
+# Colors
+WHITE = (255, 255, 255)
+BLACK = (0, 0, 0)
+RED = (255, 0, 0)
+GREEN = (0, 255, 0)
+BLUE = (0, 0, 255)
+GRAY = (100, 100, 100)
+YELLOW = (255, 255, 0)
